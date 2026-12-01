@@ -28,21 +28,12 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v7.0.1
-      - name: Setup Node.js
-        uses: actions/setup-node@v7
-        with:
-          node-version: '24'        
-      - name: Setup Ruby, JRuby and TruffleRuby
+      - name: Setup Ruby
         uses: ruby/setup-ruby@v1.328.0
         with:
-          ruby-version: '3.1'
+          ruby-version: '3.2'
           bundler-cache: true
-          cache-version: 0
-      - name: Install UglifyJS
-        run: npm install -g uglify-js
-      - name: Minify JS files
-        run: |
-          uglifyjs assets/js/plugins/jquery.greedy-navigation.js assets/js/_main.js assets/js/theme.js -c -m -o assets/js/main.min.js
+          cache-version: 1
       - name: Configure GitHub Pages
         id: pages
         uses: actions/configure-pages@v6.0.0
