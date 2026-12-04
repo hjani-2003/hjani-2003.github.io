@@ -1,26 +1,30 @@
-/* Plain, single-column site. Colors are variables so dark mode is one block. */
+/* Plain, single-column site in calico-cat colors:
+   cream fur for the page, black patches for the text, ginger patches for links.
+   Colors are variables so dark mode is one block. */
 
 :root {
-  --bg: #ffffff;
-  --text: #1f2328;
-  --muted: #6b7280;
-  --link: #1d4ed8;
-  --rule: #e5e7eb;
-  --code-bg: #f6f8fa;
+  --bg: #fdf8f1;        /* cream fur */
+  --text: #2b2420;      /* black patch */
+  --muted: #7a6a5c;
+  --link: #b4541a;      /* ginger patch */
+  --rule: #eadfd2;
+  --code-bg: #f5ede2;
   --font: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
   --mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
 }
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --bg: #111214;
-    --text: #e6e6e6;
-    --muted: #9ca3af;
-    --link: #8ab4f8;
-    --rule: #2a2c30;
-    --code-bg: #1b1d21;
+    --bg: #1c1815;      /* tortoiseshell night */
+    --text: #efe6da;
+    --muted: #a8998a;
+    --link: #f0a35e;
+    --rule: #3a322b;
+    --code-bg: #262019;
   }
 }
+
+::selection { background: var(--link); color: var(--bg); }
 
 * { box-sizing: border-box; }
 
@@ -74,6 +78,7 @@ hr { border: 0; border-top: 1px solid var(--rule); margin: 2rem 0; }
   border-radius: 50%;
   object-fit: cover;
   flex-shrink: 0;
+  box-shadow: 0 0 0 3px var(--bg), 0 0 0 5px var(--link);   /* thin ginger ring */
 }
 .intro h1 { margin: 0 0 0.2rem; }
 .intro .tagline { margin: 0 0 0.5rem; color: var(--muted); }
@@ -149,3 +154,6 @@ pre {
   color: var(--muted);
   font-size: 0.85rem;
 }
+
+/* --- P.S. line at the bottom of the homepage ---------------------------- */
+.ps { margin-top: 2.5rem; color: var(--muted); font-style: italic; }

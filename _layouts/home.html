@@ -2,7 +2,7 @@
 layout: default
 ---
 <header class="intro">
-  <img src="{{ site.author.avatar | relative_url }}" alt="Photo of {{ site.author.name }}">
+  <img src="{{ site.author.avatar | relative_url }}" alt="Profile picture: a calico cat">
   <div>
     <h1>{{ site.author.name }}</h1>
     <p class="tagline">{{ site.author.tagline }}</p>
@@ -20,4 +20,8 @@ layout: default
 {% include post-list.html limit=site.home_posts_limit %}
 {% if site.posts.size > site.home_posts_limit %}
 <p><a href="{{ '/blog/' | relative_url }}">All posts →</a></p>
+{% endif %}
+
+{% if page.ps %}
+<p class="ps">P.S. {{ page.ps }}</p>
 {% endif %}

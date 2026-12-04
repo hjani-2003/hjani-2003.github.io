@@ -2,7 +2,7 @@
 # After editing this file, restart `bundle exec jekyll serve` to see changes.
 
 title       : "Harman Jani"
-description : "Harman Jani's website and blog"
+description : "website and blog"
 url         : "https://hjani-2003.github.io"
 baseurl     : ""
 lang        : "en"
@@ -10,22 +10,16 @@ lang        : "en"
 # About you: shown at the top of the homepage.
 author:
   name     : "Harman Jani"
-  tagline  : "Research Fellow, Ahmedabad University"
-  avatar   : "/images/profile.png"   # replace this file with your own photo (square works best)
+  tagline  : "Research Fellow"
+  avatar   : "/images/profile.jpg"   # square photo works best
 
 # Links shown under your name. Leave a value empty to hide it.
 # The order here is the order on the page.
 links:
-  - label : "Email"
-    url   : ""            # e.g. "mailto:you@example.com"
   - label : "GitHub"
     url   : "https://github.com/hjani-2003"
-  - label : "Google Scholar"
-    url   : ""
   - label : "LinkedIn"
-    url   : ""
-  - label : "X"
-    url   : ""
+    url   : "https://in.linkedin.com/in/harman-jani"
 
 # Blog ------------------------------------------------------------------------
 permalink        : /blog/:year/:month/:title/

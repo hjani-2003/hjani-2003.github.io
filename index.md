@@ -1,5 +1,7 @@
 ---
 layout: home
+# Shown at the bottom of the homepage, below the Writing list. Delete the line to hide it.
+ps: "My real photo didn't pass peer review."
 ---
 
 <!--
@@ -8,6 +10,6 @@ layout: home
   The "Writing" list below this text is filled in automatically from _posts/.
 -->
 
-I'm a Research Fellow at Ahmedabad University. *Replace this with a few sentences about yourself: what you work on, what you're curious about, and what someone can expect to find here.*
+Hi! I’m a Research Fellow at Ahmedabad University, where I use deep learning to help computers make sense of medical images like MRI and CT scans. My research focuses on segmentation, teaching models to pick out meaningful regions, even when the scanner or hospital changes.
 
-You can add more paragraphs, a short timeline of where you've studied or worked, or a list of things you've built. Anything you write here appears above the list of posts.
+I’m also curious about what happens under the hood, from how computers work to how learning algorithms actually learn. I’ll share occasional posts and resources to make these ideas easier to explore.

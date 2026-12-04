@@ -4,8 +4,8 @@
     {
       "name": "jekyll",
       "runtimeExecutable": "bundle",
-      "runtimeArgs": ["exec", "jekyll", "serve", "--livereload", "--port", "4000"],
-      "port": 4000
+      "runtimeArgs": ["exec", "jekyll", "serve", "--port", "4001", "--destination", "/tmp/claude-1000/-home-harman-Harman-github-academicpages-hjani-2003-github-io/0d9cd809-9c3c-46b6-9d46-47a678ad9ac5/scratchpad/site-preview"],
+      "port": 4001
     }
   ]
 }
